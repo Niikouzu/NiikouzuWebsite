@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Niikouzu Site</title>
+  <style>
+    #message {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="message">Loading...</div>
+
+  <script>
+    const messages = [
+      "Hello, world!",
+      "Living was the best, wasn't it?",
+      "Divided by zero.",
+      "You aren't supossed to be here.",
+      "Are you real?"
+    ];
+    const randomIndex = Math.floor(Math.random() * messages.length);
+    const randomMessage = messages[randomIndex];
+
+    document.getElementById("message").textContent = randomMessage;
+  </script>
+
+</body>
+</html>
